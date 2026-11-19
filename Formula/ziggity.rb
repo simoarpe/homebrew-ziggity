@@ -1,30 +1,30 @@
 class Ziggity < Formula
   desc "Terminal UI for Git, written in Zig"
   homepage "https://github.com/simoarpe/ziggity"
-  version "0.62.0"
+  version "0.63.0"
   license "MIT"
 
   depends_on "git"
 
   on_macos do
     on_arm do
-      url "https://github.com/simoarpe/ziggity/releases/download/v0.62.0/ziggity-v0.62.0-aarch64-macos.tar.gz"
-      sha256 "11399e569240493b9cdabbe1c4eaccdd2205a123b8d26ac34c08be75a8f95b8a"
+      url "https://github.com/simoarpe/ziggity/releases/download/v0.63.0/ziggity-v0.63.0-aarch64-macos.tar.gz"
+      sha256 "b969e08458fdd1d4283c56b67defa3ca02fed3c2b8a9e2aa21db3a0e412b6e8e"
     end
     on_intel do
-      url "https://github.com/simoarpe/ziggity/releases/download/v0.62.0/ziggity-v0.62.0-x86_64-macos.tar.gz"
-      sha256 "8468898fe3407c4bc8b1eadc41ca2fa6a178d24fb36f04859c9aa92bdc3443c0"
+      url "https://github.com/simoarpe/ziggity/releases/download/v0.63.0/ziggity-v0.63.0-x86_64-macos.tar.gz"
+      sha256 "ec85fadea51e809f81fd00f5af92feacaaeb58e2ab0331f0365d2f9be70cb5ee"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/simoarpe/ziggity/releases/download/v0.62.0/ziggity-v0.62.0-aarch64-linux-musl.tar.gz"
-      sha256 "76ed47c4f1d5620866c46b23f2f21661cff086edcedcce65a47e4093ed03c37d"
+      url "https://github.com/simoarpe/ziggity/releases/download/v0.63.0/ziggity-v0.63.0-aarch64-linux-musl.tar.gz"
+      sha256 "0e8cc13cfe3ef1e768f083f993ad445d067fe9f96496171673de7782f7a3f628"
     end
     on_intel do
-      url "https://github.com/simoarpe/ziggity/releases/download/v0.62.0/ziggity-v0.62.0-x86_64-linux-musl.tar.gz"
-      sha256 "eb65f54e399ee2bf479e21746b5b54b268a8a365fbf3492310860623612503c4"
+      url "https://github.com/simoarpe/ziggity/releases/download/v0.63.0/ziggity-v0.63.0-x86_64-linux-musl.tar.gz"
+      sha256 "4593a1b91cec2bd47673f147af3c23cf66c0abdff0c726bf2d1fc4c220d1955b"
     end
   end
 
